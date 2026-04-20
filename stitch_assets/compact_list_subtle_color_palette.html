@@ -1,0 +1,216 @@
+<!DOCTYPE html><html class="light" lang="en"><head>
+<meta charset="utf-8">
+<meta content="width=device-width, initial-scale=1.0" name="viewport">
+<title>prompt_basket</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&amp;family=Inter:wght@400;500;600&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet">
+<script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-container-low": "#f2f4f4",
+                        "on-tertiary-fixed": "#3d2412",
+                        "on-tertiary-fixed-variant": "#5e412d",
+                        "secondary-fixed": "#f9e288",
+                        "on-secondary-container": "#605101",
+                        "secondary-dim": "#615203",
+                        "secondary-fixed-dim": "#ead47c",
+                        "surface-bright": "#f9f9f9",
+                        "on-secondary": "#fff8ec",
+                        "on-error-container": "#6e0a12",
+                        "on-tertiary": "#fff7f4",
+                        "surface": "#f9f9f9",
+                        "tertiary-container": "#e5bca1",
+                        "on-primary-container": "#00415f",
+                        "error-dim": "#67040d",
+                        "outline-variant": "#afb3b3",
+                        "background": "#f9f9f9",
+                        "inverse-on-surface": "#9c9d9d",
+                        "on-surface-variant": "#5b6061",
+                        "primary": "#16658e",
+                        "surface-dim": "#d7dbdb",
+                        "tertiary-fixed-dim": "#d6ae94",
+                        "surface-container-highest": "#dfe3e4",
+                        "secondary-container": "#f9e288",
+                        "on-background": "#2f3334",
+                        "on-surface": "#2f3334",
+                        "inverse-primary": "#87c8f6",
+                        "tertiary-fixed": "#e5bca1",
+                        "on-primary-fixed": "#002b41",
+                        "surface-variant": "#dfe3e4",
+                        "on-primary-fixed-variant": "#004a6c",
+                        "primary-container": "#87c8f6",
+                        "surface-container-high": "#e6e9e9",
+                        "primary-fixed-dim": "#7abae8",
+                        "outline": "#777b7c",
+                        "on-secondary-fixed-variant": "#6a5b0d",
+                        "tertiary": "#785843",
+                        "surface-tint": "#16658e",
+                        "error-container": "#fa746f",
+                        "tertiary-dim": "#6b4d38",
+                        "primary-fixed": "#87c8f6",
+                        "secondary": "#6e5e11",
+                        "on-primary": "#f5f9ff",
+                        "on-error": "#fff7f6",
+                        "on-secondary-fixed": "#4b3f00",
+                        "error": "#a83836",
+                        "primary-dim": "#005980",
+                        "surface-container": "#eceeef",
+                        "surface-container-lowest": "#ffffff",
+                        "on-tertiary-container": "#543825",
+                        "inverse-surface": "#0c0f0f"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                    "spacing": {},
+                    "fontFamily": {
+                        "headline": [
+                            "Manrope"
+                        ],
+                        "body": [
+                            "Manrope"
+                        ],
+                        "label": [
+                            "Manrope"
+                        ]
+                    }
+                },
+            },
+        }
+    </script>
+<style>
+        body {
+            font-family: 'Manrope', sans-serif;
+            background-color: #f2f4f4; /* surface-container-low */
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+        }
+        .app-container {
+            width: 450px;
+            height: 800px;
+            border-radius: 1.5rem; /* xl */
+            box-shadow: 0 20px 40px rgba(47, 51, 52, 0.1);
+            position: relative;
+            overflow: hidden;
+            display: flex;
+            flex-direction: column;
+        }
+    </style>
+</head>
+<body class="text-on-surface bg-surface-container-low antialiased">
+<div class="app-container bg-slate-50">
+<!-- TopNavBar JSON Applied -->
+<header class="bg-slate-50/80 backdrop-blur-md text-blue-500 font-manrope font-semibold tracking-tight docked full-width top-0 rounded-t-2xl flex justify-between items-center w-full px-5 py-3 relative z-10 border-b border-slate-200/60">
+<div class="text-lg font-extrabold text-on-surface" style="">Prompt Basket</div>
+<div class="flex items-center space-x-2">
+<button aria-label="add" class="text-on-surface-variant bg-white hover:bg-slate-100 rounded-full p-2 transition-all duration-200 border border-slate-200 shadow-sm active:scale-95 active:shadow-none" style="">
+<span class="material-symbols-outlined" style="">add</span>
+</button>
+<button aria-label="search" class="text-on-surface-variant bg-white hover:bg-slate-100 rounded-full p-2 transition-all duration-200 border border-slate-200 shadow-sm active:scale-95 active:shadow-none" style="">
+<span class="material-symbols-outlined" style="">search</span>
+</button>
+<button aria-label="history" class="text-on-surface-variant bg-white hover:bg-slate-100 rounded-full p-2 transition-all duration-200 border border-slate-200 shadow-sm active:scale-95 active:shadow-none" style="">
+<span class="material-symbols-outlined" style="">history</span>
+</button>
+<button aria-label="settings" class="text-on-surface-variant bg-white hover:bg-slate-100 rounded-full p-2 transition-all duration-200 border border-slate-200 shadow-sm active:scale-95 active:shadow-none" style="">
+<span class="material-symbols-outlined" style="">settings</span>
+</button>
+</div>
+</header>
+<!-- Main Content Area -->
+<main class="flex-1 overflow-y-auto px-5 py-6">
+<!-- Breadcrumb -->
+<nav class="flex items-center text-label-md text-on-surface-variant mb-6 font-label">
+<span class="hover:text-primary cursor-pointer transition-colors" style="">Home</span>
+<span class="material-symbols-outlined text-[16px] mx-1 opacity-50" style="">chevron_right</span>
+<span class="font-medium text-on-surface" style="">Marketing copy</span>
+</nav>
+<!-- List Content -->
+<div class="space-y-4">
+<!-- Folder Item -->
+<div class="group flex items-center p-4 bg-white hover:bg-slate-50 transition-all duration-200 cursor-pointer relative border border-slate-200 rounded-2xl shadow-sm hover:shadow-md active:scale-95 active:shadow-none">
+<div class="w-10 h-10 rounded-full bg-secondary-container flex items-center justify-center mr-4 flex-shrink-0">
+<span class="material-symbols-outlined text-secondary-dim" style="">folder</span>
+</div>
+<div class="flex-1 min-w-0">
+<h3 class="text-body-lg font-medium text-on-surface truncate font-body" style="">Campaign Ideas</h3>
+<p class="text-label-md text-on-surface-variant truncate font-label mt-0.5" style="">3 items</p>
+</div>
+<div class="ml-4 flex-shrink-0 opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="text-label-md font-mono text-outline-variant bg-slate-100 px-2 py-1 rounded" style="">1</span>
+</div>
+</div>
+<!-- File Item 1 -->
+<div class="group flex items-center p-4 bg-white hover:bg-slate-50 transition-all duration-200 cursor-pointer relative border border-slate-200 rounded-2xl shadow-sm hover:shadow-md active:scale-95 active:shadow-none">
+<div class="w-10 h-10 rounded-full bg-primary-container/30 flex items-center justify-center mr-4 flex-shrink-0">
+<span class="material-symbols-outlined text-primary" style="font-variation-settings: &quot;FILL&quot; 1;">description</span>
+</div>
+<div class="flex-1 min-w-0">
+<h3 class="text-body-lg font-medium text-on-surface truncate font-body" style="">SEO Blog Intro.md</h3>
+<p class="text-label-md text-on-surface-variant truncate font-label mt-0.5" style="">Summarizes top keywords for spring tech sales.</p>
+</div>
+<div class="ml-4 flex-shrink-0 opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="text-label-md font-mono text-outline-variant bg-slate-100 px-2 py-1 rounded" style="">2</span>
+</div>
+</div>
+<!-- File Item 2 -->
+<div class="group flex items-center p-4 bg-white hover:bg-slate-50 transition-all duration-200 cursor-pointer relative border border-slate-200 rounded-2xl shadow-sm hover:shadow-md active:scale-95 active:shadow-none">
+<div class="w-10 h-10 rounded-full bg-secondary-fixed-dim/30 flex items-center justify-center mr-4 flex-shrink-0">
+<span class="material-symbols-outlined text-secondary-dim" style="">code</span>
+</div>
+<div class="flex-1 min-w-0">
+<h3 class="text-body-lg font-medium text-on-surface truncate font-body" style="">api_config.json</h3>
+<p class="text-label-md text-on-surface-variant truncate font-label mt-0.5" style="">Base configuration for OpenAI endpoints.</p>
+</div>
+<div class="ml-4 flex-shrink-0 opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="text-label-md font-mono text-outline-variant bg-slate-100 px-2 py-1 rounded" style="">3</span>
+</div>
+</div>
+<!-- File Item 3 -->
+<div class="group flex items-center p-4 bg-white hover:bg-slate-50 transition-all duration-200 cursor-pointer relative border border-slate-200 rounded-2xl shadow-sm hover:shadow-md active:scale-95 active:shadow-none">
+<div class="w-10 h-10 rounded-full bg-tertiary-container/30 flex items-center justify-center mr-4 flex-shrink-0">
+<span class="material-symbols-outlined text-tertiary-dim" style="">settings_ethernet</span>
+</div>
+<div class="flex-1 min-w-0">
+<h3 class="text-body-lg font-medium text-on-surface truncate font-body" style="">prompt_template.yaml</h3>
+<p class="text-label-md text-on-surface-variant truncate font-label mt-0.5" style="">Standardized prompt structure for RAG.</p>
+</div>
+<div class="ml-4 flex-shrink-0 opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="text-label-md font-mono text-outline-variant bg-slate-100 px-2 py-1 rounded" style="">4</span>
+</div>
+</div>
+<!-- File Item 4 -->
+<div class="group flex items-center p-4 bg-white hover:bg-slate-50 transition-all duration-200 cursor-pointer relative border border-slate-200 rounded-2xl shadow-sm hover:shadow-md active:scale-95 active:shadow-none">
+<div class="w-10 h-10 rounded-full bg-surface-variant flex items-center justify-center mr-4 flex-shrink-0">
+<span class="material-symbols-outlined text-on-surface-variant" style="">text_snippet</span>
+</div>
+<div class="flex-1 min-w-0">
+<h3 class="text-body-lg font-medium text-on-surface truncate font-body" style="">notes.txt</h3>
+<p class="text-label-md text-on-surface-variant truncate font-label mt-0.5" style="">Quick brainstorming on user personas.</p>
+</div>
+<div class="ml-4 flex-shrink-0 opacity-0 group-hover:opacity-100 transition-opacity">
+<span class="text-label-md font-mono text-outline-variant bg-slate-100 px-2 py-1 rounded" style="">5</span>
+</div>
+</div>
+</div>
+</main>
+<!-- Toast Notification (Overlaid) -->
+<div class="absolute inset-0 pointer-events-none flex items-center justify-center z-50">
+<div class="bg-primary text-on-primary px-6 py-3 rounded-full flex items-center shadow-[0_32px_64px_rgba(47,51,52,0.06)] animate-fade-in-up">
+<span class="material-symbols-outlined mr-2" style="font-variation-settings: &quot;FILL&quot; 1;">check_circle</span>
+<span class="font-body font-medium" style="">Copy Success!</span>
+</div>
+</div>
+</div>
+</body></html>

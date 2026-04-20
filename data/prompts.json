@@ -1,0 +1,45 @@
+{
+  "root": {
+    "id": "root",
+    "type": "folder",
+    "name": "Root",
+    "children": [
+      "imo6wjjv6ca1j",
+      "imo6wl937iohd"
+    ]
+  },
+  "items": {
+    "imo6wjjv6ca1j": {
+      "id": "imo6wjjv6ca1j",
+      "type": "folder",
+      "name": "PaperClinic",
+      "parent": "root",
+      "children": [
+        "imo6wlziu0kze"
+      ]
+    },
+    "imo6wl937iohd": {
+      "id": "imo6wl937iohd",
+      "type": "prompt",
+      "name": "design guide",
+      "content": "핵심 미학: 깔끔함, 전문성, 신뢰성\n\n구성:\n\n미니멀리즘 접근: 불필요한 장식과 복잡한 배경 배제, 충분한 여백 확보.\n\n안정적인 구도: 균형 잡힌 정보 배치로 안정감과 질서 부여.\n\n가독성 및 타이포그래피:\n\n명확한 글꼴: 가독성이 뛰어난 산세리프 계열 또는 깔끔한 명조 계열 글꼴 사용.\n\n높은 명도 대비: 배경과 텍스트/그래픽 간의 확실한 대비로 선명도 극대화.\n\n간결한 텍스트: 이미지 내 텍스트는 최소화하고 핵심 내용만 간결하게 표현.\n\n데이터 시각화 및 아이콘:\n\n명확한 표현: 차트, 그래프, 다이어그램은 왜곡 없이 정확하고 명확하게 시각화.\n\n직관적인 아이콘: 보편적이고 이해하기 쉬운 단순한 형태의 아이콘 활용.\n\n색상 및 패턴:\n\n차분한 색조: 공식적이고 차분한 분위기의 제한된 색상 팔레트 사용 (지나치게 화려한 색상 지양).\n\n단순한 패턴: 복잡한 패턴 대신 단색 배경이나 아주 미묘한 질감 정도만 허용.\n\n이미지 내용:\n\n전문적 이미지: 관련 분야를 대표하는 전문적인 이미지 사용 (단, 특정 인물이나 브랜드 노출은 피함).\n\n선명도: 흐릿하거나 왜곡되지 않은 선명하고 깨끗한 이미지 품질 유지.",
+      "parent": "root"
+    },
+    "imo6wlziu0kze": {
+      "id": "imo6wlziu0kze",
+      "type": "folder",
+      "name": "evaluation",
+      "parent": "imo6wjjv6ca1j",
+      "children": [
+        "imo6wmyw3izeb"
+      ]
+    },
+    "imo6wmyw3izeb": {
+      "id": "imo6wmyw3izeb",
+      "type": "prompt",
+      "name": "evaluation gudie",
+      "content": "블라블라",
+      "parent": "imo6wlziu0kze"
+    }
+  }
+}
